@@ -1,0 +1,24 @@
+nohup: ignoring input
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://65.21.144.198:5002
+Press CTRL+C to quit
+ * Restarting with watchdog (inotify)
+ * Debugger is active!
+ * Debugger PIN: 440-915-729
+79.163.153.233 - - [10/Feb/2026 11:47:05] "GET / HTTP/1.1" 200 -
+79.163.153.233 - - [10/Feb/2026 11:47:05] "GET /api/questions HTTP/1.1" 200 -
+79.163.153.233 - - [10/Feb/2026 11:48:46] "GET /api/summaries HTTP/1.1" 200 -
+79.163.153.233 - - [10/Feb/2026 11:48:47] "POST /api/ask HTTP/1.1" 200 -
+79.163.153.233 - - [10/Feb/2026 11:49:50] "POST /api/ask HTTP/1.1" 200 -
+79.163.153.233 - - [10/Feb/2026 11:49:52] "POST /api/ask HTTP/1.1" 200 -
+79.163.153.233 - - [10/Feb/2026 11:54:20] "POST /api/ask HTTP/1.1" 200 -
+79.163.153.233 - - [10/Feb/2026 11:54:30] "POST /api/ask HTTP/1.1" 200 -
+79.163.153.233 - - [10/Feb/2026 11:54:55] "POST /api/ask HTTP/1.1" 200 -
+79.163.153.233 - - [10/Feb/2026 11:55:56] "POST /api/ask HTTP/1.1" 200 -
+79.163.153.233 - - [10/Feb/2026 11:56:42] "POST /api/ask HTTP/1.1" 200 -
+79.163.153.233 - - [10/Feb/2026 11:58:11] "POST /api/ask HTTP/1.1" 200 -
+79.163.153.233 - - [10/Feb/2026 11:58:15] "POST /api/ask HTTP/1.1" 200 -
